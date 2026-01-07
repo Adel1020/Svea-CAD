@@ -1,0 +1,29 @@
+body {
+  font-family: Arial;
+  margin: 0;
+  padding: 0;
+}
+
+.title {
+  text-align: center;
+  margin-top: 40px;
+}
+
+button {
+  padding: 8px 15px;
+  margin: 5px;
+  cursor: pointer;
+}
+
+/* THEMES */
+.start { background: white; }
+.citizen { background: #e6ffe6; }
+.police { background: #e6f0ff; }
+.admin { background: #2b2b2b; color: white; }
+
+.card {
+  background: white;
+  padding: 15px;
+  margin: 15px;
+  border-radius: 8px;
+}
